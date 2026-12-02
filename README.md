@@ -1,6 +1,6 @@
 # US case law: The special federal courts (Claims, Customs, Customs and Patent Appeals, Tax, International Trade, military and others)
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the special federal courts (Claims, Customs, Customs and Patent Appeals, Tax, International Trade, military and others), United States, which global-law reads at `united-states/federal-special/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the special federal courts (Claims, Customs, Customs and Patent Appeals, Tax, International Trade, military and others), United States, which global-law reads at `united-states/federal/federal-special/caselaw/`.
 
 Every published opinion of the special federal courts (Claims, Customs, Customs and Patent Appeals, Tax, International Trade, military and others) in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 144,890 decisions from 1793-10-01 to the end of the source (Cust. Ct., Ct. Cl., M.J., T.C., B.T.A., F.2d, C.C.P.A., Fed. Cl., F. Supp., Ct. Int'l Trade, C.M.A., F. Supp. 2d and 25 more).
